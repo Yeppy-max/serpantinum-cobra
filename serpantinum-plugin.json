@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "yeppy-max.cobra",
+  "name": "Cobra",
+  "version": "1.0.0",
+  "description": "@description",
+  "authors": ["Yeppy-max"],
+  "homepage": "https://github.com/Yeppy-max/serpantinum-cobra",
+  "license": "MIT",
+  "tags": ["wallpaper", "wallhaven", "themes", "widgets"],
+  "serpantinum": ">=2.8.1",
+  "api": 1,
+  "icon": "󰸉",
+  "i18n": "i18n",
+  "permissions": ["wallpaper", "exec", "network", "theme-control", "shell-settings", "location"],
+  "main": "Main.qml",
+  "contributes": {
+    "windows": [
+      { "id": "deck", "file": "Deck.qml" },
+      { "id": "choose", "file": "Choose.qml" }
+    ],
+    "menuItems": [
+      { "id": "open", "name": "Cobra", "icon": "󰸉", "action": { "window": "deck" } }
+    ],
+    "barModules": [
+      { "id": "button", "name": "@bar_button", "icon": "󰸉", "face": "BarButton.qml" }
+    ],
+    "settingsTabs": [
+      { "id": "cobra", "name": "Cobra", "icon": "󰸉", "file": "CobraTab.qml", "keywords": "@keywords" }
+    ]
+  }
+}
